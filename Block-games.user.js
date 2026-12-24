@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Bloqueador de Sites de Jogos
 // @namespace    http://tampermonkey.net/
-// @version      5.1.0
+// @version      5.2.0
 // @description  Bloqueia sites de jogos com interface profissional, allowlist configurável e página totalmente inutilizável
 // @author       Profissional
 // @match        *://*/*
@@ -34,11 +34,13 @@
     const ALLOWED_DOMAINS = [
         'krunker.io',
         'deeeep.io',
-        'evowars.io'
+        'evowars.io',
+        'itch.io',
+        'gamejolt.com'
     ];
 
     // ============================================================
-    // BLOCKLIST (v5.1)
+    // BLOCKLIST (v5.2)
     // ============================================================
     const BLOCKED_DOMAINS = [
         // Portais populares
@@ -103,9 +105,8 @@
         // CDNs de incorporação
         'gamedistribution.com', 'gamemonetize.com', 'gamepix.com', 'famobi.com',
 
-        // Nuvem / UGC
-        'now.gg', 'roblox.com', 'chess.com', 'lichess.org', 'scratch.mit.edu',
-        'itch.io'
+        // Nuvem / UGC (itch.io e gamejolt.com removidos — agora na allowlist)
+        'now.gg', 'roblox.com', 'chess.com', 'lichess.org', 'scratch.mit.edu'
     ];
 
     // ============================================================
@@ -420,7 +421,7 @@
                     ${CONFIG.backButton ? '<button class="gb-btn gb-btn-primary" id="gb-back-btn">← Voltar</button>' : ''}
                 </div>
                 <div class="gb-meta">
-                    <span>Bloqueador de Jogos • v5.1</span>
+                    <span>Bloqueador de Jogos • v5.2</span>
                     ${CONFIG.showAttempts ? `<span>Tentativas: <strong>${attempts}</strong></span>` : ''}
                     ${CONFIG.keyboardShortcut ? '<span><span class="gb-kbd">Esc</span> para voltar</span>' : ''}
                 </div>
