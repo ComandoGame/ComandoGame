@@ -8,6 +8,8 @@
 // @grant        none
 // @run-at       document-start
 // @license      MIT
+// @updateURL    https://raw.githubusercontent.com/ComandoGame/ComandoGame/refs/heads/ComandoGame/Block-games.user.js
+// @downloadURL  https://raw.githubusercontent.com/ComandoGame/ComandoGame/refs/heads/ComandoGame/Block-games.user.js
 // ==/UserScript==
 
 (function() {
