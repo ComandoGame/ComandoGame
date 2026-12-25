@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Bloqueador de Sites de Jogos
 // @namespace    http://tampermonkey.net/
-// @version      5.2.0
+// @version      5.3.0
 // @description  Bloqueia sites de jogos com interface profissional, allowlist configurável e página totalmente inutilizável
 // @author       Profissional
 // @match        *://*/*
@@ -40,7 +40,7 @@
     ];
 
     // ============================================================
-    // BLOCKLIST (v5.2)
+    // BLOCKLIST (v5.3)
     // ============================================================
     const BLOCKED_DOMAINS = [
         // Portais populares
@@ -85,12 +85,16 @@
         'classroom60x.com', 'ubggames.com', 'duckmath.org',
         'unblocked76.github.io', 'task4z.github.io', 'pgis.x10.mx',
 
-        // Jogos .io
-        'agar.io', 'agar.im', 'slither.io', 'diep.io', 'surviv.io',
-        'moomoo.io', 'krunker.io', 'skribbl.io', 'shellshock.io', 'zombs.io',
+        // Jogos .io (comer bolinhas / absorver / crescer)
+        'agar.io', 'agar.im', 'gota.io', 'tricksplit.io', 'senpa.io',
+        'glob.io', 'limax.io', 'cyborg.io', 'starpit.io',
+        'mope.io', 'hole.io', 'paper-io.com', 'hexar.io', 'boas.io',
+        'evoworld.io', 'narwhal.io', 'mope.io',
+        'slither.io', 'diep.io', 'surviv.io', 'moomoo.io',
+        'krunker.io', 'skribbl.io', 'shellshock.io', 'zombs.io',
         'starve.io', 'wings.io', 'gats.io', 'splix.io', 'powerline.io',
-        'hole.io', 'wormate.io', 'deeeep.io', 'wilds.io', 'paper-io.com',
-        'bloxd.io', 'bonk.io', 'ev.io', 'mope.io', 'narwhal.io', 'stabfish.io',
+        'wormate.io', 'deeeep.io', 'wilds.io',
+        'bloxd.io', 'bonk.io', 'ev.io', 'stabfish.io',
         'buildroyale.io', 'zombsroyale.io', '1v1.lol', 'venge.io',
         'shellshockers.com', 'soccergames.io', 'basketballlegends.io',
         'blobgame.io', 'blob.io', 'gartic.io', 'evowars.io',
@@ -105,7 +109,7 @@
         // CDNs de incorporação
         'gamedistribution.com', 'gamemonetize.com', 'gamepix.com', 'famobi.com',
 
-        // Nuvem / UGC (itch.io e gamejolt.com removidos — agora na allowlist)
+        // Nuvem / UGC (itch.io e gamejolt.com na allowlist)
         'now.gg', 'roblox.com', 'chess.com', 'lichess.org', 'scratch.mit.edu'
     ];
 
@@ -421,7 +425,7 @@
                     ${CONFIG.backButton ? '<button class="gb-btn gb-btn-primary" id="gb-back-btn">← Voltar</button>' : ''}
                 </div>
                 <div class="gb-meta">
-                    <span>Bloqueador de Jogos • v5.2</span>
+                    <span>Bloqueador de Jogos • v5.3</span>
                     ${CONFIG.showAttempts ? `<span>Tentativas: <strong>${attempts}</strong></span>` : ''}
                     ${CONFIG.keyboardShortcut ? '<span><span class="gb-kbd">Esc</span> para voltar</span>' : ''}
                 </div>
